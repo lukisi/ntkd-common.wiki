@@ -13,9 +13,9 @@ La classe HCoord è nota a questi moduli:
 
 E' una classe serializzabile, cioè le cui istanze sono adatte al passaggio di dati a metodi remoti (vedi framework [ZCD](../../zcd/wiki/ita_ZCD)). Una sua istanza contiene le coordinate gerarchiche di un g-nodo nella mappa del nodo: livello e identificativo nel livello.
 
-== NodeID ==
+## NodeID
 La classe NodeID è nota a questi moduli:
  * Neighborhood
  * ...
 
-E' una classe serializzabile, cioè le cui istanze sono adatte al passaggio di dati a metodi remoti (vedi framework [[Netsukuku/ita/docs/Librerie/ZCD|ZCD]]). Una sua istanza contiene un intero a 32 bit che identifica, in modo presumibilmente univoco, una identità che vive in un nodo.
+E' una classe serializzabile, cioè le cui istanze sono adatte al passaggio di dati a metodi remoti (vedi framework [ZCD](../../zcd/wiki/ita_ZCD)). Una sua istanza contiene un intero a 32 bit che identifica, in modo presumibilmente univoco, una identità che vive in un nodo.
